@@ -5,9 +5,9 @@
 package com.mycompany.st10508037_prog6112_exam;
 
 //exam question 1
-public class IProduct {
 
-    public static void main(String[] args) {
-        System.out.println("Hello World!");
-    }
+public interface IProduct {
+    int GetTotalProductsSold();
+    double GetAverageProductSold();
+    String GetMostPopularProduct();
 }
